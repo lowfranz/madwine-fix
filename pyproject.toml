@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "madwine-fix"
+version = "0.1.0"
+description = "Syncs Madium CDN, Luau LSP, and MCP binaries on Linux for Madwine"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+madwine-fix = "madwine_fix.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
